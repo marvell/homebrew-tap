@@ -6,25 +6,25 @@ cask "sprut" do
     end
   end
 
-  version "0.4.4"
+  version "0.4.5"
 
   on_macos do
     on_arm do
-      sha256 "5700545e1cfc444c027f656a4a48c2390520fd9788a724b8d25f5841c2086517"
+      sha256 "9b4bd168cd75676807e96a0c8b0a7ad0c280d19a122313d6f8bbc78b84bffce9"
       url "https://github.com/marvell/sprut/releases/download/v#{version}/sprut_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9518149a685d6b3265f505a0ac66ce7ae2d2dea8553e171ccb872d8231da02f7"
+      sha256 "ac67242c72c09d5ba25e44986f9565dc182495cba2411a6b5a7411491a44971c"
       url "https://github.com/marvell/sprut/releases/download/v#{version}/sprut_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "dc0508f379ed2fa18233a0ea79aeb45cb47b7f20e008c94ea8cc29ad8d4d237e"
+      sha256 "944056a253a69b6074acb742ae499e5d428753b556584f62afc698d8937af813"
       url "https://github.com/marvell/sprut/releases/download/v#{version}/sprut_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "293fd8440dc3f8890990b7d6604683c0b64d759d0190c5e44344de8f25638cfb"
+      sha256 "5708ab6b46071715a1e0ba8fc927debc14b9b0ed2b92f9a894b88dcdbd3d383c"
       url "https://github.com/marvell/sprut/releases/download/v#{version}/sprut_#{version}_linux_amd64.tar.gz"
     end
   end
